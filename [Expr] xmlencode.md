@@ -1,4 +1,4 @@
-> EncodeXml
+> **xmlencode** -- _EncodeXml_
 
 对字符串进行xml编码
 

@@ -1,4 +1,4 @@
-> StringUpperCase
+> **uppercases** -- _StringUpperCase_
 
 将字符串变为大写
 

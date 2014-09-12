@@ -1,4 +1,4 @@
-> ConvertInteger2String
+> **i2s** -- _ConvertInteger2String_
 
 将整数转为字符串
 

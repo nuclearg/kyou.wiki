@@ -1,4 +1,4 @@
-> EncodeUrl
+> **urlencode** -- _EncodeUrl_
 
 对字符串进行url编码
 

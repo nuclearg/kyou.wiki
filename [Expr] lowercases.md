@@ -1,4 +1,4 @@
-> StringLowerCase
+> **lowercases** -- _StringLowerCase_
 
 将字符串变为小写
 

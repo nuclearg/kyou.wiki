@@ -1,4 +1,4 @@
-> ConvertString2Bytes
+> **s2b** -- _ConvertString2Bytes_
 
 将字符串转为字节数组
 

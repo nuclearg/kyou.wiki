@@ -1,4 +1,4 @@
-> Attribute
+> **a** -- _Attribute_
 
 求报文元素的某个属性的值
 

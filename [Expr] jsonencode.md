@@ -1,4 +1,4 @@
-> EncodeJson
+> **jsonencode** -- _EncodeJson_
 
 对字符串进行json编码
 

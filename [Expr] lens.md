@@ -1,4 +1,4 @@
-> LenString
+> **lens** -- _LenString_
 
 求字符串的长度
 

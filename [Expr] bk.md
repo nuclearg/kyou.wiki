@@ -1,4 +1,4 @@
-> Backspace
+> **bk** -- _Backspace_
 
 从最终输出的报文字节流中回退指定的字节
 

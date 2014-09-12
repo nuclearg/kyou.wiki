@@ -1,4 +1,4 @@
-> AlignString
+> **aligns** -- _AlignString_
 
 将字符串向左侧或右侧对齐。如果字符串的长度小于期望长度则将在空位处补上指定的字符串，如果源字符串的长度超过期望的长度则将超出部分截断
 
@@ -18,15 +18,15 @@
 
 #### 后缀 _(Complex)_
 
-* align (String)_
+* align _(String)_
 
     对齐方式，可选项为'l'或'r'，分别表示向左对齐还是向右对齐
 
-* padding (String)_
+* padding _(String)_
 
     用于填补空位的字符串
 
-* len (Int)_
+* len _(Int)_
 
     期望的最终字符串长度
 

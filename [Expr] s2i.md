@@ -1,4 +1,4 @@
-> ConvertString2Integer
+> **s2i** -- _ConvertString2Integer_
 
 将字符串转为整数
 

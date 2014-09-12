@@ -1,4 +1,4 @@
-> ConvertBytes2String
+> **b2s** -- _ConvertBytes2String_
 
 将字节数组转为字符串
 
