@@ -1,4 +1,4 @@
-## 目录
+### 目录
 
 * [简介](https://github.com/nuclearg/kyou/wiki)
   * [[概念定义]]
