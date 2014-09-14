@@ -26,15 +26,12 @@
 #### 示例
 
 * align='r', padding=' ', len=5<br/>
-
 给定的字符串为abc，则结果为 abc
 
 * align='r', padding='xy',len=8<br/>
-
 给定的字符串为123，则结果为xyxyx123
 
 * align='l', padding='a', len=2<br/>
-
 给定的字符串为qwerty，则结果为qw
 
 #### 相关链接
