@@ -12,9 +12,20 @@
 
 #### 后缀 _(Complex)_
 
-align 对齐方式，可选项为'l'或'r'，分别表示向左对齐还是向右对齐
-<<<DOC_ITEM_DELIMITER>>>padding 用于填补空位的字符串
-<<<DOC_ITEM_DELIMITER>>>len 期望的最终字符串长度
+* align _(String)_
+
+    对齐方式，可选项为'l'或'r'，分别表示向左对齐还是向右对齐
+
+
+* padding _(String)_
+
+    用于填补空位的字符串
+
+
+* len _(Int)_
+
+    期望的最终字符串长度
+
 #### 示例：
 
 * align='r', padding=' ', len=5
