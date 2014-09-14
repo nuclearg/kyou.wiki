@@ -1,4 +1,4 @@
-> [attr**?=**'value'] -- _EQIgnoreCase_
+> [attr?='value']
 
 判断报文节点的属性值是否与指定字符串相等
 

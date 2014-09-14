@@ -1,4 +1,4 @@
-> [attr**^?=**'value'] -- _StartWithIgnoreCase_
+> [attr^?='value']
 
 判断报文节点的属性值是否以指定字符串开头
 

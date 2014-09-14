@@ -1,4 +1,4 @@
-> {left}** **{right} -- _Ancestor_
+> {left} {right}
 
 祖先节点匹配器
 

@@ -1,4 +1,4 @@
-> {left}****{right} -- _And_
+> {left}{right}
 
 表示“与”关系的管道匹配器
 

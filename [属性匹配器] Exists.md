@@ -1,4 +1,4 @@
-> [attr****'value'] -- _Exists_
+> [attr'value']
 
 判断报文节点是否存在指定的属性
 
