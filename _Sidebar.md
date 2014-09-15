@@ -13,9 +13,9 @@
   * [[数组原型]]
 * [[组包样式定义]]
   * [[匹配器]]
-  * [[全部匹配器列表]]
+    * [[全部匹配器列表]]
   * [[表达式]]
-  * [[全部表达式列表]]
+    * [[全部表达式列表]]
 * [[示例]]
   * [json示例](https://github.com/nuclearg/kyou/wiki/%5B示例%5D-json)
   * [xml示例](https://github.com/nuclearg/kyou/wiki/%5B示例%5D-xml)
