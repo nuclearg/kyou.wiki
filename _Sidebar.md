@@ -2,6 +2,7 @@
 
 * [简介](https://github.com/nuclearg/kyou/wiki)
   * [[概念定义]]
+  * [[核心流程]]
   * [[如何使用]]
 
 * [[文档对象模型]]
