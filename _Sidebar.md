@@ -19,6 +19,6 @@
     * [[全部匹配器列表]]
   * [[脚本]]
 * [[示例]]
-  * [json示例](https://github.com/nuclearg/kyou/wiki/%5B示例%5D-json)
-  * [xml示例](https://github.com/nuclearg/kyou/wiki/%5B示例%5D-xml)
+  * [[json示例]]
+  * [[xml示例]]
 * [[其它]]
