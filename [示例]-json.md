@@ -14,14 +14,14 @@
     
     <style match="array">
         <format>"%":[%%],</format>
-        <param>s2b n</param>
+        <param>s2b jsonencode n</param>
         <param>m</param>
         <param>bk 1</param>
     </style>   
 
     <style match="array>field">
         <format>"%",</format>
-        <param>s2b v</param>
+        <param>s2b jsonencode v</param>
     </style>
     
     <style match="array>struct">
